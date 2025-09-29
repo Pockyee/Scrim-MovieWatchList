@@ -2,3 +2,92 @@ html, body {
     margin: 0;
     padding: 0;
 }
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/* body * {
+    border: solid red;
+} */
+
+header {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: 150px;
+    background: url('https://images.unsplash.com/photo-1628432136678-43ff9be34064') center/cover no-repeat;
+    margin-bottom: 2em;
+    justify-content: space-between;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 0;
+}
+
+.title {
+    padding: 1em;
+    position: relative;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1;
+}
+
+.search-bar {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    height: 2em;
+    width: 80%;
+    margin: auto auto -1em;
+    z-index: 1;
+    
+}
+#search {
+    flex: 100%;
+}
+
+img {
+  width: 100px;  
+  height: auto;    
+  max-width: 100%;  
+  margin: auto 0;  
+}
+#movie-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+.movie {
+    display: flex;
+    width: 370px;
+    height: 300pxpx;
+    margin: 0 auto;
+    border-bottom: #6B7280 solid 1px;
+}
+.movie>div{
+    display: flex;
+    flex-direction: column;
+    margin: 1em;
+}
+.movie>div>*{
+    display: flex;
+    justify-content: space-between;
+}
+.movie h2{
+    font-size: 1.2rem;
+}
+.movie h3{
+    font-size: 0.8rem;
+}
+.movie p{
+    font-size: 0.9rem;
+    color: #6B7280;
+}
