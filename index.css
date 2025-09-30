@@ -38,6 +38,10 @@ header::after {
     z-index: 1;
 }
 
+.title a {
+    color: white;
+}
+
 .search-bar {
     position: relative;
     display: flex;
@@ -90,4 +94,7 @@ img {
 .movie p{
     font-size: 0.9rem;
     color: #6B7280;
+}
+.watch {
+    cursor: pointer;
 }
